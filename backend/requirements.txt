@@ -1,0 +1,35 @@
+# AppointmentAI Backend — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Or use pyproject.toml: pip install -e ".[dev]"
+
+# ── Web Framework ──────────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# ── Database ───────────────────────────────────────────────────────────────────
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+alembic>=1.13.3
+
+# ── Auth & Security ────────────────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.9
+cryptography>=43.0.0
+
+# ── Validation ─────────────────────────────────────────────────────────────────
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+email-validator>=2.2.0
+phonenumbers>=8.13.0
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+python-dateutil>=2.9.0
+pytz>=2024.2
+httpx>=0.27.0
+structlog>=24.4.0
+
+# ── Dev / Testing ──────────────────────────────────────────────────────────────
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+anyio>=4.4.0
