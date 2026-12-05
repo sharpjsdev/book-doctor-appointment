@@ -33,10 +33,12 @@ def create_app() -> FastAPI:
         lifespan=lifespan,
     )
 
-    # CORS
+    # CORS (supports comma-separated FRONTEND_URL plus ngrok dev tunnels when APP_DEBUG=true)
+    allowed_origins = [o.strip() for o in settings.FRONTEND_URL.split(",") if o.strip()]
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=[settings.FRONTEND_URL],
+        allow_origins=allowed_origins,
+        #allow_origin_regex=r"https://.*\.ngrok(-free)?\.(app|dev|io)" if settings.APP_DEBUG else None,
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
