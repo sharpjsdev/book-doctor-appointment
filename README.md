@@ -14,7 +14,8 @@ AppointmentAI is a full-stack, multi-tenant SaaS platform built around a **bilin
 https://github.com/user-attachments/assets/bfb6d640-0604-4bf5-a42d-cfcc0bea582f
 
 
-https://github.com/user-attachments/assets/1450540f-7a5c-476f-8638-b29b65339a2b
+
+https://github.com/user-attachments/assets/ac6a873a-c8bb-4477-a4ae-e0c954093adf
 
 ---
 
