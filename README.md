@@ -10,9 +10,10 @@ AppointmentAI is a full-stack, multi-tenant SaaS platform built around a **bilin
 
 > Watch live bilingual **Hindi & English AI Voice Receptionist** bookings against **Dr. Satyendra Sharma Clinic**'s real-time doctor schedules.
 
-https://github.com/user-attachments/assets/0a6dd862-7312-4fcc-8a35-bdce48e99279
 
-https://github.com/user-attachments/assets/eca5c011-d352-4322-bfa1-afc156594d9c
+https://github.com/user-attachments/assets/ed9f67e8-e069-490b-bcf2-2b4a51fbae63
+
+https://github.com/user-attachments/assets/1450540f-7a5c-476f-8638-b29b65339a2b
 
 ---
 
